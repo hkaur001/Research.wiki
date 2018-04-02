@@ -1,0 +1,9 @@
+The Global Beer Market is expected to reach $792.2 Billion by 2022. Beer is one among the most popular alcoholic beverages in the world which is composed of malted cereals, hops and water. The traditional changes have influenced the consumers’ perceptual experience about alcoholic beverages. Organizations in the business have introduced light and also low-calorie drinks to focus on female consumers, and it is steadily growing. Changing social life-style among the working class with growing disposable income, specially in increasing Asian economies, has fueled the growth of the global beer market.
+
+Rapidly changing demands of consumers has driven the market players to adopt industry ideas like collaborations and also acquisitions to sustain in the market.
+
+The global beer market is expected to create revenue of $792.2 billion by 2022, rising at a CAGR of 7.2% during the forecast period (2016–2022). On the basis of categories, the beer market is classified into light beer and strong beer.The strong beer market can hold larger market share in terms of value.
+
+The Global Beer Market report highlights the adoption of Beer globally.Based on Product Type, the market is segmented into Light Beer and Strong Beer. On the basis of Production, the market is segmented into Macro Brewery and Micro Brewery. On the basis of Category, the market is segmented into Premium Category,Super Premium Category, and Normal Category. Based on Packaging, the market is segmented into Canned Beer,Bottled Beer, and Draught Beer.The report also covers geographical segmentation of Beer market.The geographies included in the report are North America, Europe, Asia-Pacific, Middle East and Africa. For the better analysis, the geographies are segmented into countries.
+
+Full Report: [https://kbvresearch.com/global-beer-market/](https://kbvresearch.com/global-beer-market/)
