@@ -10,4 +10,4 @@ Evolving buyer preferencefor packaged and also processed food and rising accepta
 
 However, high research and also development and also high initial investment cost are supposed to restrain the Global Aseptic Packaging Market Growth the cost of installing new packaging equipment and advanced packaging technology.
 
-Full Report: [https://kbvresearch.com/aseptic-packaging-market/](https://kbvresearch.com/aseptic-packaging-market/)https://kbvresearch.com/aseptic-packaging-market/
+Full Report: [https://kbvresearch.com/aseptic-packaging-market/](https://kbvresearch.com/aseptic-packaging-market/)
