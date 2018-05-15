@@ -1,4 +1,5 @@
 Global Smart Locks Market: Size
+
 The Global Smart Locks Market is forecasted to attain a market size of $1.2 billion by 2023, increasing at a CAGR of 19.6% for the duration of the forecast period of time. Digital locks which can be handled with the help of various applications on a device are known as smart locks. Wi-Fi, Bluetooth as well as both technologies are widely used to operate smart locks. The increasing concern over safety, security or privacy, important advancements in the cableless communication technology, significant rise in disposable income among the customers, quick urbanization, and growing need to create connectivity across all the digital equipment in a house have added to the development of the smart locks market.
 
 Global Smart Locks Market: Growth
